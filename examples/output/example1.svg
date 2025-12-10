@@ -1,0 +1,68 @@
+<svg width="860" height="850" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+      <style>
+        .bus-label { 
+          font-size: 13px; 
+          fill: #1a1a1a; 
+          font-weight: bold; 
+          font-family: Arial, sans-serif;
+        }
+        .element-label { 
+          font-size: 11px; 
+          fill: #333333; 
+          font-weight: 500;
+          font-family: Arial, sans-serif;
+        }
+        .connection-line { 
+          stroke: #000000; 
+          stroke-width: 3; 
+          fill: none;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+        .title-text {
+          font-family: Arial, sans-serif;
+          font-weight: bold;
+        }
+        .subtitle-text {
+          font-family: Arial, sans-serif;
+        }
+      </style>
+    </defs>
+  
+<text x="430" y="25" text-anchor="middle" font-size="18" class="title-text" fill="#000000">Diagrama Unifilar - Ejemplo 1</text>
+<text x="430" y="42" text-anchor="middle" font-size="13" class="subtitle-text" fill="#444444">Ezeiza - 500kV</text>
+<g id="connections">
+<path d="M 150 76 L 150 250" class="connection-line"/>
+<path d="M 150 250 L 150 250 L 150 610 L 150 610" class="connection-line"/>
+<path d="M 150 76 L 150 370" class="connection-line"/>
+<path d="M 150 370 L 150 370 L 150 490 L 150 490" class="connection-line"/>
+<path d="M 150 76 L 150 490" class="connection-line"/>
+<path d="M 150 490 L 400 490 L 400 76" class="connection-line"/>
+<path d="M 150 76 L 150 610" class="connection-line"/>
+<path d="M 150 610 L 400 610" class="connection-line"/>
+<path d="M 400 76 L 400 250" class="connection-line"/>
+<path d="M 400 76 L 400 370" class="connection-line"/>
+</g>
+<g id="buses">
+<rect x="25" y="64" width="250" height="12" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="150" y="55" text-anchor="middle" class="bus-label">Barra 1</text>
+<rect x="275" y="64" width="250" height="12" fill="#1a1a1a" stroke="#000000" stroke-width="2"/>
+<text x="400" y="55" text-anchor="middle" class="bus-label">Barra 2</text>
+</g>
+<g id="elements">
+<circle cx="125" cy="250" r="4" fill="#000000"/><circle cx="175" cy="250" r="4" fill="#000000"/><line x1="125" y1="250" x2="135" y2="250" stroke="#000000" stroke-width="3"/><rect x="135" y="235" width="30" height="30" fill="#FFFFFF" stroke="#000000" stroke-width="2.5"/><line x1="140" y1="250" x2="160" y2="250" stroke="#000000" stroke-width="3"/><line x1="175" y1="250" x2="165" y2="250" stroke="#000000" stroke-width="3"/>
+<text x="150" y="328" text-anchor="middle" class="element-label">BRK1</text>
+<circle cx="125" cy="370" r="4" fill="#000000"/><line x1="125" y1="370" x2="137.5" y2="370" stroke="#000000" stroke-width="3"/><line x1="137.5" y1="370" x2="162.5" y2="370" stroke="#000000" stroke-width="3"/><line x1="162.5" y1="370" x2="175" y2="370" stroke="#000000" stroke-width="3"/><circle cx="175" cy="370" r="4" fill="#000000"/>
+<text x="150" y="448" text-anchor="middle" class="element-label">DS1</text>
+<circle cx="100" cy="490" r="4" fill="#000000"/><line x1="100" y1="490" x2="120" y2="490" stroke="#000000" stroke-width="3"/><line x1="117" y1="490" x2="120" y2="490" stroke="#000000" stroke-width="3"/><circle cx="135" cy="490" r="18" fill="none" stroke="#000000" stroke-width="3"/><circle cx="165" cy="490" r="18" fill="none" stroke="#000000" stroke-width="3"/><line x1="183" y1="490" x2="180" y2="490" stroke="#000000" stroke-width="3"/><line x1="180" y1="490" x2="200" y2="490" stroke="#000000" stroke-width="3"/><circle cx="200" cy="490" r="4" fill="#000000"/><text x="150" y="538" text-anchor="middle" font-size="11" font-weight="bold" fill="#333333">132kV</text>
+<text x="150" y="568" text-anchor="middle" class="element-label">TR1</text>
+<circle cx="120" cy="610" r="4" fill="#000000"/><line x1="120" y1="610" x2="260" y2="610" stroke="#000000" stroke-width="3"/><path d="M 245 605 L 260 610 L 245 615" fill="#000000" stroke="#000000" stroke-width="2"/><text x="220" y="598" text-anchor="middle" font-size="11" font-weight="bold" fill="#000000">ET Zárate</text>
+<text x="150" y="688" text-anchor="middle" class="element-label">LINE1</text>
+<circle cx="400" cy="232.5" r="4" fill="#000000"/><line x1="400" y1="232.5" x2="400" y2="267.5" stroke="#000000" stroke-width="3"/><path d="M 400 267.5 L 392 259.5 M 400 267.5 L 408 259.5" stroke="#000000" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="328" text-anchor="middle" class="element-label">LOAD1</text>
+<circle cx="400" cy="327.5" r="4" fill="#000000"/><line x1="400" y1="327.5" x2="400" y2="347.5" stroke="#000000" stroke-width="3"/><circle cx="400" cy="370" r="22.5" fill="#FFFFFF" stroke="#000000" stroke-width="3"/><text x="400" y="376" text-anchor="middle" font-size="16" font-weight="bold" fill="#000000">G</text>
+<text x="400" y="448" text-anchor="middle" class="element-label">GEN1</text>
+</g>
+</svg>
